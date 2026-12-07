@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang="ja" data-astro-cid-z4jru4n3><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備 | そろえ帳</title><script async src="https://www.googletagmanager.com/gtag/js?id=G-VSD94V6KQX"></script><script>(function(){const gaId = "G-VSD94V6KQX";
+
+            window.dataLayer = window.dataLayer || [];
+            // define:vars はこのスクリプトを関数で包むため、下のクリック計測から呼べるよう window に置く
+            window.gtag = function gtag() {
+              dataLayer.push(arguments);
+            };
+            gtag('js', new Date());
+            gtag('config', gaId, { anonymize_ip: true });
+          })();</script><script>
+      document.addEventListener('click', function (event) {
+        var anchor = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+        if (!anchor) return;
+        var href = anchor.href;
+        // 自作の note（有料テンプレ等）へのクリック（2026-10-03）。アフィリの KPI に混ざらないよう別イベントで送る
+        if (href.indexOf('note.com/like_quince7527') !== -1) {
+          if (typeof gtag === 'function') gtag('event', 'note_click', { link_url: href, page_path: location.pathname });
+          return;
+        }
+        var linkKind = null;
+        if (href.indexOf('amazon.co.jp/tryAB') !== -1) {
+          linkKind = 'amazon_business';
+        } else if (
+          (href.indexOf('amazon.co.jp') !== -1 || href.indexOf('amazon.com') !== -1) &&
+          href.indexOf('tag=') !== -1
+        ) {
+          linkKind = 'amazon';
+        } else if (href.indexOf('px.a8.net') !== -1) {
+          linkKind = 'a8';
+        } else if (href.indexOf('hb.afl.rakuten.co.jp') !== -1 || href.indexOf('af.moshimo.com') !== -1) {
+          linkKind = 'rakuten';
+        } else if ((anchor.getAttribute('rel') || '').indexOf('sponsored') !== -1) {
+          linkKind = 'other';
+        }
+        if (!linkKind) return;
+        var linkDomain = '';
+        try {
+          linkDomain = new URL(href, location.href).hostname;
+        } catch (e) {}
+        if (typeof gtag === 'function') {
+          gtag('event', 'affiliate_click', {
+            link_kind: linkKind,
+            link_domain: linkDomain,
+            offer_id: anchor.dataset.offer || '',
+            page_path: location.pathname,
+          });
+        }
+        // 自前の計測。bot（webdriver）は送らない。失敗してもリンクの動きには影響させない
+        try {
+          if (!navigator.webdriver && navigator.sendBeacon) {
+            navigator.sendBeacon(
+              'https://t.soroecho.com/c',
+              JSON.stringify({
+                kind: linkKind,
+                offer: anchor.dataset.offer || '',
+                page: location.pathname,
+                href_host: linkDomain,
+              }),
+            );
+          }
+        } catch (e) {}
+      });
+    </script><meta name="description" content="部屋にたまったフィギュアは、箱なし・プライズ品・開封品が混ざったままでも、まとめて宅配買取に出せる店があります。フィギュア買取ネット・トイフォレスト・カイトリワールドの公式ページから、箱なしやプライズの扱い、段ボールの無料枚数、送料・返送料、出張の有無を整理し、付属品のそろえ方や梱包のしかたまでまとめました。"><link rel="canonical" href="https://soroecho.com/articles/figure-matomeuri/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icons/192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/icons/180.png"><link rel="alternate" type="application/rss+xml" title="そろえ帳" href="/rss.xml"><meta name="robots" content="index, follow"><meta name="generator" content="Astro v7.3.1"><meta property="og:type" content="article"><meta property="og:site_name" content="そろえ帳"><meta property="og:title" content="フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備 | そろえ帳"><meta property="og:description" content="部屋にたまったフィギュアは、箱なし・プライズ品・開封品が混ざったままでも、まとめて宅配買取に出せる店があります。フィギュア買取ネット・トイフォレスト・カイトリワールドの公式ページから、箱なしやプライズの扱い、段ボールの無料枚数、送料・返送料、出張の有無を整理し、付属品のそろえ方や梱包のしかたまでまとめました。"><meta property="og:url" content="https://soroecho.com/articles/figure-matomeuri/"><meta property="og:locale" content="ja_JP"><meta property="og:image" content="https://soroecho.com/og/figure-matomeuri.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備 — そろえ帳"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備 | そろえ帳"><meta name="twitter:description" content="部屋にたまったフィギュアは、箱なし・プライズ品・開封品が混ざったままでも、まとめて宅配買取に出せる店があります。フィギュア買取ネット・トイフォレスト・カイトリワールドの公式ページから、箱なしやプライズの扱い、段ボールの無料枚数、送料・返送料、出張の有無を整理し、付属品のそろえ方や梱包のしかたまでまとめました。"><meta name="twitter:image" content="https://soroecho.com/og/figure-matomeuri.png"><meta name="twitter:site" content="@soroecho"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"そろえ帳","url":"https://soroecho.com","description":"鉄道模型（Nゲージ）の始め方と、使わなくなった模型・ホビーの売り方をまとめるガイド。"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"そろえ帳","url":"https://soroecho.com"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://soroecho.com/"},{"@type":"ListItem","position":2,"name":"記事一覧","item":"https://soroecho.com/articles/"},{"@type":"ListItem","position":3,"name":"フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備","item":"https://soroecho.com/articles/figure-matomeuri/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備","description":"部屋にたまったフィギュアは、箱なし・プライズ品・開封品が混ざったままでも、まとめて宅配買取に出せる店があります。フィギュア買取ネット・トイフォレスト・カイトリワールドの公式ページから、箱なしやプライズの扱い、段ボールの無料枚数、送料・返送料、出張の有無を整理し、付属品のそろえ方や梱包のしかたまでまとめました。","url":"https://soroecho.com/articles/figure-matomeuri/","datePublished":"2026-12-07T00:00:00.000Z","dateModified":"2026-12-07T00:00:00.000Z","author":{"@type":"Organization","name":"そろえ帳 運営者"},"publisher":{"@type":"Organization","name":"そろえ帳"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://soroecho.com/articles/figure-matomeuri/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"箱がないフィギュアも買い取ってもらえますか？","acceptedAnswer":{"@type":"Answer","text":"フィギュア買取ネットは「外箱なしOK」と案内しており、カイトリワールドも箱なしのフィギュアを買取可能としています（申込時の備考欄に書くと見積額を案内）。箱が残っているものは、潰さずに一緒に送りましょう。"}},{"@type":"Question","name":"ゲームセンターの景品（プライズ）のフィギュアも売れますか？","acceptedAnswer":{"@type":"Answer","text":"フィギュア買取ネットはプライズフィギュアの買取を案内しており、箱なしのプライズ品も対象としています。トイフォレストは「プライズ・食玩」の買取ページを設けていますが、ゲームセンター系のぬいぐるみは買取不可としているため、フィギュア以外の景品は送る前に確認してください。"}},{"@type":"Question","name":"飾っていたフィギュアは洗ってから送ったほうがよいですか？","acceptedAnswer":{"@type":"Answer","text":"ほこりを柔らかい筆やブロアーで軽く払う程度にとどめ、水洗いや分解はしないほうが安全です。塗装やパーツを傷めると、かえって状態が悪くなるおそれがあります。"}},{"@type":"Question","name":"量が多くて自分で運べません。","acceptedAnswer":{"@type":"Answer","text":"フィギュア買取ネットは段ボールを20箱まで無料で届けてくれ、関西圏を中心に出張買取もあります。トイフォレストは東京・神奈川・千葉・埼玉を中心に全国へ出張しています（エリアや品物によっては宅配での対応）。"}}]}</script><link rel="stylesheet" href="/_astro/BaseLayout.B0urTzgN.css"><style>.email-signup[data-astro-cid-kdlozfn6]{background:var(--color-bg-card);border:1px solid var(--color-border);border-radius:var(--radius-lg);margin:2.5rem 0;padding:1.5rem}.email-signup[data-astro-cid-kdlozfn6] h2[data-astro-cid-kdlozfn6]{border-left:none;margin:0 0 .5rem;padding-left:0;font-size:1.05rem}.email-signup__lead[data-astro-cid-kdlozfn6]{color:var(--color-text-muted);margin:0 0 1rem;font-size:.9rem;line-height:1.8}.email-signup__label[data-astro-cid-kdlozfn6]{display:none}.email-signup__row[data-astro-cid-kdlozfn6]{flex-wrap:wrap;gap:.75rem;display:flex}.email-signup__input[data-astro-cid-kdlozfn6]{border:1px solid var(--color-border-strong);border-radius:var(--radius-sm);background:var(--color-bg);flex:240px;padding:.6rem .8rem;font-size:.95rem}.email-signup__button[data-astro-cid-kdlozfn6]{background:var(--color-primary);color:#fff;border-radius:var(--radius-sm);cursor:pointer;border:none;height:44px;padding:0 1.5rem;font-size:.95rem;font-weight:700}.email-signup__button[data-astro-cid-kdlozfn6]:hover{background:var(--color-primary-hover)}.email-signup__pending[data-astro-cid-kdlozfn6]{color:var(--color-text-muted);margin:2rem 0;font-size:.8rem}
+.eyecatch[data-astro-cid-yuatfsof]{line-height:0;display:block}.eyecatch[data-astro-cid-yuatfsof] svg[data-astro-cid-yuatfsof]{width:100%;height:auto;display:block}.article-card[data-astro-cid-7ahxywo7]{gap:0;padding:0;overflow:hidden}.article-card__media[data-astro-cid-7ahxywo7]{border-bottom:1px solid var(--color-border)}.article-card__body[data-astro-cid-7ahxywo7]{flex-direction:column;flex:1;padding:1.25rem 1.5rem 1.5rem;display:flex}.article-card__title[data-astro-cid-7ahxywo7]{color:var(--color-text);-webkit-line-clamp:2;-webkit-box-orient:vertical;margin:.75rem 0 .25rem;font-size:1.05rem;font-weight:800;line-height:1.5;display:-webkit-box;overflow:hidden}.article-card__desc[data-astro-cid-7ahxywo7]{color:var(--color-text-muted);-webkit-line-clamp:2;-webkit-box-orient:vertical;flex:1;margin:0;font-size:.9rem;line-height:1.7;display:-webkit-box;overflow:hidden}.article-card__meta[data-astro-cid-7ahxywo7]{color:var(--color-text-muted);margin:.9rem 0 0;font-size:.78rem}
+</style><link rel="stylesheet" href="/_astro/_slug_.DE7v3Ud6.css"></head><body data-astro-cid-z4jru4n3><a class="skip-link" href="#main-content" data-astro-cid-z4jru4n3>本文へ移動</a><header class="site-header" data-astro-cid-z4jru4n3><div class="site-header__inner" data-astro-cid-z4jru4n3><p class="site-header__name" data-astro-cid-z4jru4n3><a href="/" data-astro-cid-z4jru4n3><span class="brand-mark" aria-hidden="true" data-astro-cid-z4jru4n3>帳</span>そろえ帳</a></p><nav class="site-nav" aria-label="主要ナビゲーション" data-astro-cid-z4jru4n3><ul data-astro-cid-z4jru4n3><li data-astro-cid-z4jru4n3><a href="/articles/" data-astro-cid-z4jru4n3>記事一覧</a></li><li data-astro-cid-z4jru4n3><a href="/about/" data-astro-cid-z4jru4n3>運営者</a></li></ul></nav></div></header><main id="main-content" data-astro-cid-z4jru4n3><p class="pr-notice" data-astro-cid-jqv5i22p>本ページにはアフィリエイト広告（Amazonアソシエイト等）が含まれます。表示内容は公式情報と自費体験に基づき、報酬の有無で評価を変えることはありません。</p><div class="breadcrumbs-wrap" data-astro-cid-z4jru4n3><nav class="breadcrumbs" aria-label="パンくずリスト" data-astro-cid-vx4iavld><ol data-astro-cid-vx4iavld><li data-astro-cid-vx4iavld><a href="/" data-astro-cid-vx4iavld>トップ</a><span class="breadcrumbs__sep" aria-hidden="true" data-astro-cid-vx4iavld>›</span></li><li data-astro-cid-vx4iavld><a href="/articles/" data-astro-cid-vx4iavld>記事一覧</a><span class="breadcrumbs__sep" aria-hidden="true" data-astro-cid-vx4iavld>›</span></li><li data-astro-cid-vx4iavld><span aria-current="page" data-astro-cid-vx4iavld>フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備</span></li></ol></nav></div><article class="page article" data-astro-cid-sgg5joot><div class="article__eyecatch" data-astro-cid-sgg5joot><span class="eyecatch" data-astro-cid-yuatfsof><svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false" data-astro-cid-yuatfsof><defs data-astro-cid-yuatfsof><linearGradient id="ecdttyom-g" x1="1" y1="0" x2="0" y2="1" data-astro-cid-yuatfsof><stop offset="0" stop-color="#3a1830" data-astro-cid-yuatfsof></stop><stop offset="0.55" stop-color="#5c2a4c" data-astro-cid-yuatfsof></stop><stop offset="1" stop-color="#8a4a74" data-astro-cid-yuatfsof></stop></linearGradient><pattern id="ecdttyom-p" width="28" height="28" patternUnits="userSpaceOnUse" data-astro-cid-yuatfsof><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity="0.14" stroke-width="1" data-astro-cid-yuatfsof></path></pattern></defs><rect width="400" height="225" fill="url(#ecdttyom-g)" data-astro-cid-yuatfsof></rect><rect width="400" height="225" fill="url(#ecdttyom-p)" data-astro-cid-yuatfsof></rect><circle cx="375" cy="115" r="149" fill="#fff" fill-opacity="0.08" data-astro-cid-yuatfsof></circle><text x="32" y="50" fill="#fff" fill-opacity="0.72" font-size="10" font-weight="700" letter-spacing="2.4" data-astro-cid-yuatfsof>HOBBY BUYBACK</text><text x="32" y="140" fill="#fff" font-size="34" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>フィギュア</text><text x="32" y="184" fill="#fff" font-size="34" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>まとめ売り</text><g transform="translate(346,167)" data-astro-cid-yuatfsof><rect width="22" height="22" rx="6" fill="#f0c05a" data-astro-cid-yuatfsof></rect><text x="11" y="16" text-anchor="middle" fill="#3a1830" font-size="12" font-weight="800" data-astro-cid-yuatfsof>帳</text></g></svg></span></div><span class="badge badge--hobby-kaitori">フィギュア・プラモの買取</span><h1 data-astro-cid-sgg5joot>フィギュアのまとめ売りガイド｜箱なし・プライズ・開封品が混ざっていても送れる店と、売る前の準備</h1><p class="article__meta" data-astro-cid-sgg5joot>公開日: <time datetime="2026-12-07T00:00:00.000Z" data-astro-cid-sgg5joot>2026年12月7日</time><span class="article__meta-sep" aria-hidden="true" data-astro-cid-sgg5joot>・</span>読了目安: 約8分</p><nav class="article__toc" aria-label="目次" data-astro-cid-sgg5joot><p class="article__toc-title" data-astro-cid-sgg5joot>目次</p><ol data-astro-cid-sgg5joot><li data-astro-cid-sgg5joot><a href="#結論-仕分けは最小限にして条件の合う店にまとめて送る" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>01</span>結論: 仕分けは最小限にして、条件の合う店に「まとめて」送る</a></li><li data-astro-cid-sgg5joot><a href="#箱なし開封品プライズ品は売れる-3社の公式の扱い" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>02</span>箱なし・開封品・プライズ品は売れる？ 3社の公式の扱い</a></li><li data-astro-cid-sgg5joot><a href="#まとめ売りの送料返送料段ボール出張を比べる" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>03</span>まとめ売りの送料・返送料・段ボール・出張を比べる</a></li><li data-astro-cid-sgg5joot><a href="#準備1-種類ごとに分けてざっくり数を数える" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>04</span>準備1: 種類ごとに分けて、ざっくり数を数える</a></li><li data-astro-cid-sgg5joot><a href="#準備2-付属品台座パーツをそろえほこりは軽く払うだけ" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>05</span>準備2: 付属品・台座・パーツをそろえ、ほこりは軽く払うだけ</a></li><li data-astro-cid-sgg5joot><a href="#準備3-箱は潰さず1体ずつ包んで詰める" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>06</span>準備3: 箱は潰さず、1体ずつ包んで詰める</a></li><li data-astro-cid-sgg5joot><a href="#申し込みから入金までの流れと用意するもの" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>07</span>申し込みから入金までの流れと、用意するもの</a></li><li data-astro-cid-sgg5joot><a href="#まとめ" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>08</span>まとめ</a></li></ol></nav><div class="article__body" data-astro-cid-sgg5joot><p>箱なし・プライズ品・開封品が混ざったフィギュアでも、<strong>まとめて段ボールに詰めて宅配買取に出せる店</strong>があります。</p>
+<p>ただし、箱なしやプライズ品をどう扱うか、何箱まで段ボールを無料でくれるか、断ったときに返送料がかかるかは店によって違います。送る前にそこだけ確かめておけば、仕分けで悩む時間はぐっと減ります。</p>
+<p>この記事では、フィギュアを扱う買取店3社の条件を公式ページの記載どおりに並べ、売る前の準備と梱包のしかたをまとめました（確認日: 2026年12月7日）。買取価格は品物と時期で変わるため、ここでは比べていません。</p>
+<h2 id="結論-仕分けは最小限にして条件の合う店にまとめて送る">結論: 仕分けは最小限にして、条件の合う店に「まとめて」送る</h2>
+<p>部屋にたまったフィギュアを一つずつ調べて売り先を分けると、それだけで何日もかかります。まとめ売りなら、次の順で進めるのがいちばん手間が少なくなります。</p>
+<ol>
+<li>箱なし・プライズ品も受け付けている店を選ぶ</li>
+<li>付属品・台座・パーツを本体とそろえる</li>
+<li>ほこりを軽く払う（分解・水洗いはしない）</li>
+<li>箱は潰さず、1体ずつ包んで段ボールに詰める</li>
+<li>査定額を見て、売るか断るかを決める</li>
+</ol>
+<p>断ったときの返送料が無料の店なら、査定を試すだけでも損をしません。量が多くて運び出せないときは、出張に来てもらえる店を選びます。</p>
+<aside class="cta-box"><p class="cta-box__ad-label">広告</p><h3 class="cta-box__title">フィギュア買取ネット</h3><p class="cta-box__body">フィギュア・鉄道模型などの宅配買取。送料は一律無料、段ボールは20箱まで無料。</p><a class="cta-box__button" href="https://px.a8.net/svt/ejp?a8mat=4BIL0I+EVVOA+2P0S+BYDTU" data-offer="figure-kaitori-net" rel="sponsored nofollow noopener" target="_blank">フィギュア買取ネットの公式サイトへ</a></aside>
+<h2 id="箱なし開封品プライズ品は売れる-3社の公式の扱い">箱なし・開封品・プライズ品は売れる？ 3社の公式の扱い</h2>
+<p>まず気になるのが「箱がない」「開けて飾っていた」「ゲームセンターの景品」というフィギュアを受け付けてもらえるかどうかです。各社の公式ページに書かれている内容を並べました。</p>
+<table>
+<thead>
+<tr>
+<th>店</th>
+<th>箱なし</th>
+<th>開封品</th>
+<th>プライズ品</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>フィギュア買取ネット</td>
+<td>「外箱なしOK」</td>
+<td>公式ページで確認できず</td>
+<td>買取の案内あり。箱なしも対象</td>
+</tr>
+<tr>
+<td>トイフォレスト</td>
+<td>公式ページで確認できず</td>
+<td>壊れているもの等も相談可</td>
+<td>「プライズ・食玩」の買取ページあり</td>
+</tr>
+<tr>
+<td>カイトリワールド</td>
+<td>買取可能（申込時の備考欄に記載）</td>
+<td>状態とパーツの有無を確認のうえ買取可能</td>
+<td>よくある質問では確認できず</td>
+</tr>
+</tbody>
+</table>
+<h3 id="フィギュア買取ネット">フィギュア買取ネット</h3>
+<p>公式トップで「外箱なしOK」とはっきり案内しています。プライズフィギュアの買取についても専用のページがあり、箱なしのプライズ品も対象としています。1点からの買取にも対応しています。</p>
+<p>開封品の扱いは、今回読んだ公式ページでは確認できませんでした。開けて飾っていたものが多い場合は、申し込みの前に問い合わせておくと安心です。</p>
+<h3 id="トイフォレスト">トイフォレスト</h3>
+<p>よくある質問では「新品に近いほど買取価格が上がりますが、壊れているもの等もご相談下さい」と案内しています。外箱の多少のスレや角落ちは減額しないとしています。</p>
+<p>プライズについては「プライズ・食玩」の買取ページがあり、一番くじなどが並んでいます。掲載価格は未開封・新古品の場合のもので、箱なしや開封品の扱いはそのページには書かれていません。また、ゲームセンター系・ディズニー系のぬいぐるみは買取不可の品目に挙げられています。景品のぬいぐるみが混ざっている場合は、フィギュアと分けておきましょう。</p>
+<h3 id="カイトリワールド">カイトリワールド</h3>
+<p>よくある質問で、箱なしのフィギュアは買取可能と案内しています。申込時の備考欄に「箱なし」と書くと見積額を案内してもらえます。開封品やパーツが破損したものも、状態とパーツの有無を確認したうえで買取可能とされ、べとつきや色あせがあっても対象です。</p>
+<p>注意したいのは、<strong>同じ商品を複数送ると、買取保証があっても大きく減額されることがある</strong>と書かれている点です。プライズ品は同じものが何体もたまりやすいので、まとめて送る前に数を確認しておきましょう。</p>
+<h2 id="まとめ売りの送料返送料段ボール出張を比べる">まとめ売りの送料・返送料・段ボール・出張を比べる</h2>
+<p>量が多いほど気になるのが、段ボールと送料、そして断ったときの返送料です。公式ページの記載どおりに並べました。</p>
+<table>
+<thead>
+<tr>
+<th>店</th>
+<th>段ボール</th>
+<th>送料</th>
+<th>断ったときの返送料</th>
+<th>出張買取</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>フィギュア買取ネット</td>
+<td>20箱まで無料</td>
+<td>無料</td>
+<td>無料（全額店負担）</td>
+<td>あり（関西圏中心）</td>
+</tr>
+<tr>
+<td>トイフォレスト</td>
+<td>公式ページで確認できず</td>
+<td>買取額3,000円以上で往復無料</td>
+<td>条件付きで無料</td>
+<td>あり（首都圏中心に全国）</td>
+</tr>
+<tr>
+<td>カイトリワールド</td>
+<td>無料（上限の記載なし）</td>
+<td>無料（3,000円未満は差引あり）</td>
+<td>条件付き</td>
+<td>公式ページで確認できず</td>
+</tr>
+</tbody>
+</table>
+<h3 id="フィギュア買取ネット-1">フィギュア買取ネット</h3>
+<p>段ボールは<strong>20箱まで無料</strong>で届けてもらえ、サイズは2種類から選べます。送料と振込手数料は無料で、査定額に納得できない場合は「送料全額を弊社負担にて返送いたします」と案内しています。15時までに連絡すれば翌日の集荷に対応しています。</p>
+<p>まとめて売るほど買取額が上乗せされるキャンペーンも案内されています。品数が多い場合は出張買取も選べ、関西圏を中心に出張料・査定料は無料、駐車料金も店の負担です。</p>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BIL0I+EVVOA+2P0S+BYDTU" rel="sponsored nofollow noopener" target="_blank">フィギュア買取ネットの公式サイトを見る</a></p>
+<h3 id="トイフォレスト-1">トイフォレスト</h3>
+<p>宅配買取は、品物全体の買取額が3,000円以上なら往復の送料や振込手数料が無料になります。3,000円未満の場合は送料がかかり、返送を希望すると着払いで戻ってきます。よくある質問では、不成立の場合は返送料をいただかないとしつつ、仮査定と本査定が同額の場合は送料をいただくとしています。</p>
+<p>出張買取は東京・神奈川・千葉・埼玉を中心に全国が対象で、「大量査定の経験豊富なスタッフがお伺いさせて頂きますので大歓迎です！」と案内しています。梱包と運搬は店側が行い、段ボールも店が用意します。支払いは原則その場ですが、金額によっては別途振込になる場合があります。エリアや品物によっては宅配での対応になります。</p>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BIL0I+BBA1M+32PA+61JSI" rel="sponsored nofollow noopener" target="_blank">トイフォレストの公式サイトを見る</a></p>
+<h3 id="カイトリワールド-1">カイトリワールド</h3>
+<p>無料の段ボールを、希望のサイズと数量を入力して依頼できます（上限の記載はありません）。集荷・自分で発送のどちらも送料は無料ですが、査定結果が3,000円未満のときは査定額から500円（宅配便）が差し引かれます。</p>
+<p>返送料は、申し込みにない商品や買取価格がつかない商品、返送依頼品以外の買取額が5,000円未満の場合などにかかります。返送された品が店に戻ってから7日を過ぎると処分されることがある点にも注意してください。出張買取については、今回読んだ公式ページでは記載を確認できませんでした。</p>
+<p>店の選び方をもっとくわしく比べたい場合は、<a href="/articles/figure-kaitori-osusume/">フィギュアの買取店の選び方と比較</a>にまとめています。</p>
+<h2 id="準備1-種類ごとに分けてざっくり数を数える">準備1: 種類ごとに分けて、ざっくり数を数える</h2>
+<p>まとめ売りでも、送る前に大まかに分けておくと申し込みがスムーズです。細かく調べる必要はありません。</p>
+<ul>
+<li><strong>箱あり</strong>（未開封・開封済みを問わず、箱が残っているもの）</li>
+<li><strong>箱なし</strong>（飾っていたもの、箱を捨ててしまったもの）</li>
+<li><strong>プライズ品・くじの景品</strong></li>
+<li><strong>フィギュア以外</strong>（ぬいぐるみ、グッズなど）</li>
+</ul>
+<p>分けたら、それぞれの数をメモしておきます。トイフォレストの出張買取では、依頼時に「お品物の大まかな数量/容積（ダンボール○個分など）」を伝えるよう案内しています。カイトリワールドのように同じ商品を複数送ると減額されることがある店もあるので、同じフィギュアが何体あるかも見ておきましょう。</p>
+<p>ぬいぐるみなど買取の対象外になりやすいものは、別に分けておくと返送の手間を避けられます。</p>
+<h2 id="準備2-付属品台座パーツをそろえほこりは軽く払うだけ">準備2: 付属品・台座・パーツをそろえ、ほこりは軽く払うだけ</h2>
+<h3 id="付属品台座パーツを本体と一緒にする">付属品・台座・パーツを本体と一緒にする</h3>
+<p>フィギュアは、台座や差し替え用の手・顔、武器などの小さなパーツが別になっていることがよくあります。棚の奥や引き出しに散らばっていることが多いので、本体ごとにそろえておきます。</p>
+<p>カイトリワールドは、細かいパーツや台座をビニール袋に入れて一緒に送るよう案内しています。どのフィギュアの部品か分からないときは、無理に合わせず「付属品」としてまとめて袋に入れておけば十分です。説明書や特典のカードなどが残っていれば、それも一緒に入れましょう。</p>
+<h3 id="手入れはほこりを払うまで">手入れは「ほこりを払う」まで</h3>
+<p>長く飾っていたフィギュアにはほこりがたまっています。柔らかい筆やブロアーで軽く払う程度で十分です。</p>
+<ul>
+<li>水洗い・水拭きはしない（塗装を傷めるおそれがあります）</li>
+<li>分解しない（関節やパーツの差し込みが傷むことがあります）</li>
+<li>アルコールや洗剤を使わない</li>
+</ul>
+<p>手を加えて状態を良くしようとするより、<strong>今の状態のまま、傷めずに送る</strong>ことを優先してください。</p>
+<h2 id="準備3-箱は潰さず1体ずつ包んで詰める">準備3: 箱は潰さず、1体ずつ包んで詰める</h2>
+<h3 id="箱は潰さない">箱は潰さない</h3>
+<p>場所を取るからと箱を畳んでいた場合も、残っている箱は一緒に送ります。組み立てられる箱は元の形に戻し、本体を箱に入れられるものは入れておきます。箱を潰したり、ほかのフィギュアの緩衝材がわりに押し込んだりしないようにしましょう。</p>
+<h3 id="梱包のしかた">梱包のしかた</h3>
+<p>フィギュア買取ネットは、配送中の汚れや型崩れがあると買取額が下がりやすいとして、緩衝材を詰めた丁寧な梱包をすすめています。トイフォレストも、配送中の破損は買取価格に大きく影響するため、梱包材や新聞紙で固定して送るよう案内しています。</p>
+<ol>
+<li>箱なしのフィギュアは、1体ずつ柔らかい紙やエアキャップで包む</li>
+<li>細いパーツ（髪の先、武器など）が折れないよう、そこにも紙を巻く</li>
+<li>重いもの・大きいものを下に、軽いもの・箱入りのものを上に入れる</li>
+<li>すき間に新聞紙や緩衝材を詰め、段ボールを振っても中身が動かないようにする</li>
+<li>パーツの袋は、本体と同じ段ボールに入れる</li>
+</ol>
+<p>カイトリワールドは、段ボールの3辺の合計を120cm以内にするよう推奨し、配送中についた凹みや傷は査定で減額になることがあるとしています。大きな段ボールに詰め込みすぎず、箱を分けたほうが安全です。</p>
+<aside class="cta-box"><p class="cta-box__ad-label">広告</p><h3 class="cta-box__title">フィギュア買取ネット</h3><p class="cta-box__body">フィギュア・鉄道模型などの宅配買取。送料は一律無料、段ボールは20箱まで無料。</p><a class="cta-box__button" href="https://px.a8.net/svt/ejp?a8mat=4BIL0I+EVVOA+2P0S+BYDTU" data-offer="figure-kaitori-net" rel="sponsored nofollow noopener" target="_blank">フィギュア買取ネットの公式サイトへ</a></aside>
+<h2 id="申し込みから入金までの流れと用意するもの">申し込みから入金までの流れと、用意するもの</h2>
+<p>宅配買取の流れはどの店もおおむね同じです。</p>
+<ol>
+<li>申し込み（フォームや電話）。段ボールが必要なら同時に依頼する</li>
+<li>梱包して発送（集荷に来てもらう、または自分で発送）</li>
+<li>店で査定し、金額の連絡が来る</li>
+<li>金額に同意すると入金。納得できなければ返送してもらう</li>
+</ol>
+<p>入金のタイミングは、フィギュア買取ネットは買取額に了承すると指定の口座に入金、トイフォレストの宅配は売却意思の確認が取れ次第即日振込、カイトリワールドは承諾後に通常当日中に振込手続き（土日祝は翌営業日の着金）と案内しています。</p>
+<h3 id="本人確認書類">本人確認書類</h3>
+<p>古物の買取では本人確認が必要です。</p>
+<ul>
+<li><strong>フィギュア買取ネット</strong>: 初めての申し込みなどの場合に身分証明書の提出が必要</li>
+<li><strong>トイフォレスト</strong>: 運転免許証・パスポート・在留カードなどのいずれか。宅配では買取申込書と身分証明書のコピーを同じ箱に入れる</li>
+<li><strong>カイトリワールド</strong>: マイページから登録（コピーの送付は不要）。初回はヤマト運輸の集荷が必須</li>
+</ul>
+<h3 id="未成年の場合">未成年の場合</h3>
+<p>フィギュア買取ネットは18歳未満または高校生の場合に保護者同意書が必要で、トイフォレストも親権者の同意が必要です。カイトリワールドは18歳未満は利用できません。</p>
+<p>フィギュアと一緒に鉄道模型もたまっている場合は、<a href="/articles/tetsudo-mokei-matomeuri/">鉄道模型のまとめ売り</a>も参考にしてください。</p>
+<h2 id="まとめ">まとめ</h2>
+<p>箱なし・プライズ品・開封品が混ざったフィギュアでも、受け付けている店を選べばまとめて送れます。仕分けは「箱あり・箱なし・プライズ・それ以外」くらいで十分で、あとは付属品と台座をそろえ、ほこりを軽く払い、箱を潰さずに1体ずつ包んで詰めるだけです。</p>
+<p>段ボールの枚数、送料・返送料、出張の有無は店ごとに違います。量と住んでいる地域に合う店を選び、断っても費用のかからない条件で査定を試してから決めると安心です。</p>
+<p>条件はキャンペーンなどで変わることがあるため、申し込む前に各社の公式ページで最新の内容を確認してください。</p>
+</div><section class="article__faq" aria-labelledby="faq-heading" data-astro-cid-sgg5joot><h2 id="faq-heading" data-astro-cid-sgg5joot>よくある質問</h2><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>箱がないフィギュアも買い取ってもらえますか？</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>フィギュア買取ネットは「外箱なしOK」と案内しており、カイトリワールドも箱なしのフィギュアを買取可能としています（申込時の備考欄に書くと見積額を案内）。箱が残っているものは、潰さずに一緒に送りましょう。</p></div><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>ゲームセンターの景品（プライズ）のフィギュアも売れますか？</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>フィギュア買取ネットはプライズフィギュアの買取を案内しており、箱なしのプライズ品も対象としています。トイフォレストは「プライズ・食玩」の買取ページを設けていますが、ゲームセンター系のぬいぐるみは買取不可としているため、フィギュア以外の景品は送る前に確認してください。</p></div><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>飾っていたフィギュアは洗ってから送ったほうがよいですか？</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>ほこりを柔らかい筆やブロアーで軽く払う程度にとどめ、水洗いや分解はしないほうが安全です。塗装やパーツを傷めると、かえって状態が悪くなるおそれがあります。</p></div><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>量が多くて自分で運べません。</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>フィギュア買取ネットは段ボールを20箱まで無料で届けてくれ、関西圏を中心に出張買取もあります。トイフォレストは東京・神奈川・千葉・埼玉を中心に全国へ出張しています（エリアや品物によっては宅配での対応）。</p></div></section><section class="article__sources" aria-labelledby="sources-heading" data-astro-cid-sgg5joot><h2 id="sources-heading" data-astro-cid-sgg5joot>出典</h2><ul data-astro-cid-sgg5joot><li data-astro-cid-sgg5joot><a href="https://figurekaitori.net/" rel="noopener" target="_blank" data-astro-cid-sgg5joot>フィギュア買取ネット（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li><li data-astro-cid-sgg5joot><a href="https://figurekaitori.net/column/prize-compare/" rel="noopener" target="_blank" data-astro-cid-sgg5joot>フィギュア買取ネット プライズフィギュアの買取（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li><li data-astro-cid-sgg5joot><a href="https://toy-forest.jp/biginner/?id=faq" rel="noopener" target="_blank" data-astro-cid-sgg5joot>トイフォレスト よくある質問（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li><li data-astro-cid-sgg5joot><a href="https://toy-forest.jp/delivery/" rel="noopener" target="_blank" data-astro-cid-sgg5joot>トイフォレスト 宅配買取（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li><li data-astro-cid-sgg5joot><a href="https://toy-forest.jp/visiting/" rel="noopener" target="_blank" data-astro-cid-sgg5joot>トイフォレスト 出張買取（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li><li data-astro-cid-sgg5joot><a href="https://toy-forest.jp/category/prize/" rel="noopener" target="_blank" data-astro-cid-sgg5joot>トイフォレスト プライズ・食玩の買取（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li><li data-astro-cid-sgg5joot><a href="https://www.kaitori-world.jp/" rel="noopener" target="_blank" data-astro-cid-sgg5joot>カイトリワールド（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li><li data-astro-cid-sgg5joot><a href="https://www.kaitori-world.jp/content/qa" rel="noopener" target="_blank" data-astro-cid-sgg5joot>カイトリワールド よくある質問（公式）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-07）</span></li></ul></section><section class="article__related" aria-labelledby="related-heading" data-astro-cid-sgg5joot><h2 id="related-heading" data-astro-cid-sgg5joot>関連記事</h2><div class="card-grid" data-astro-cid-sgg5joot><a class="card article-card" href="/articles/figure-kaitori-osusume/" data-astro-cid-7ahxywo7><div class="article-card__media" data-astro-cid-7ahxywo7><span class="eyecatch" data-astro-cid-yuatfsof><svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false" data-astro-cid-yuatfsof><defs data-astro-cid-yuatfsof><linearGradient id="ecroghxs-g" x1="0" y1="0" x2="1" y2="1" data-astro-cid-yuatfsof><stop offset="0" stop-color="#3a1830" data-astro-cid-yuatfsof></stop><stop offset="0.55" stop-color="#5c2a4c" data-astro-cid-yuatfsof></stop><stop offset="1" stop-color="#8a4a74" data-astro-cid-yuatfsof></stop></linearGradient><pattern id="ecroghxs-p" width="18" height="18" patternUnits="userSpaceOnUse" data-astro-cid-yuatfsof><circle cx="9" cy="9" r="1.5" fill="#fff" fill-opacity="0.22" data-astro-cid-yuatfsof></circle></pattern></defs><rect width="400" height="225" fill="url(#ecroghxs-g)" data-astro-cid-yuatfsof></rect><rect width="400" height="225" fill="url(#ecroghxs-p)" data-astro-cid-yuatfsof></rect><circle cx="375" cy="85" r="160" fill="#fff" fill-opacity="0.08" data-astro-cid-yuatfsof></circle><text x="32" y="50" fill="#fff" fill-opacity="0.72" font-size="10" font-weight="700" letter-spacing="2.4" data-astro-cid-yuatfsof>HOBBY BUYBACK</text><text x="32" y="104" fill="#fff" font-size="30" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>フィギュア</text><text x="32" y="144" fill="#fff" font-size="30" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>買取</text><text x="32" y="184" fill="#fff" font-size="30" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>おすすめ</text><g transform="translate(346,167)" data-astro-cid-yuatfsof><rect width="22" height="22" rx="6" fill="#f0c05a" data-astro-cid-yuatfsof></rect><text x="11" y="16" text-anchor="middle" fill="#3a1830" font-size="12" font-weight="800" data-astro-cid-yuatfsof>帳</text></g></svg></span></div><div class="article-card__body" data-astro-cid-7ahxywo7><span class="badge badge--hobby-kaitori">フィギュア・プラモの買取</span><h3 class="article-card__title" data-astro-cid-7ahxywo7>フィギュア買取のおすすめはどこ？宅配買取4社の送料・返送料・本人確認を公式情報で比べた</h3><p class="article-card__desc" data-astro-cid-7ahxywo7>フィギュアの買取店は、送料・断ったときの返送料・箱なしや開封品の扱い・送る量の4点で比べると選びやすくなります。宅配買取を行う4社の条件を公式ページの記載どおりに表で並べ、量や状態ごとに合う店の選び方をまとめました。</p><p class="article-card__meta" data-astro-cid-7ahxywo7><time datetime="2026-12-07T00:00:00.000Z" data-astro-cid-7ahxywo7>2026年12月7日</time><span aria-hidden="true" data-astro-cid-7ahxywo7> ・ </span>読了約8分</p></div></a><a class="card article-card" href="/articles/puramoderu-kaitori/" data-astro-cid-7ahxywo7><div class="article-card__media" data-astro-cid-7ahxywo7><span class="eyecatch" data-astro-cid-yuatfsof><svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false" data-astro-cid-yuatfsof><defs data-astro-cid-yuatfsof><linearGradient id="ecfk22g4-g" x1="1" y1="0" x2="0" y2="1" data-astro-cid-yuatfsof><stop offset="0" stop-color="#3a1830" data-astro-cid-yuatfsof></stop><stop offset="0.55" stop-color="#5c2a4c" data-astro-cid-yuatfsof></stop><stop offset="1" stop-color="#8a4a74" data-astro-cid-yuatfsof></stop></linearGradient><pattern id="ecfk22g4-p" width="18" height="18" patternUnits="userSpaceOnUse" data-astro-cid-yuatfsof><circle cx="9" cy="9" r="1.5" fill="#fff" fill-opacity="0.22" data-astro-cid-yuatfsof></circle></pattern></defs><rect width="400" height="225" fill="url(#ecfk22g4-g)" data-astro-cid-yuatfsof></rect><rect width="400" height="225" fill="url(#ecfk22g4-p)" data-astro-cid-yuatfsof></rect><circle cx="330" cy="63" r="154" fill="#fff" fill-opacity="0.08" data-astro-cid-yuatfsof></circle><text x="32" y="50" fill="#fff" fill-opacity="0.72" font-size="10" font-weight="700" letter-spacing="2.4" data-astro-cid-yuatfsof>HOBBY BUYBACK</text><text x="32" y="140" fill="#fff" font-size="34" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>プラモデル</text><text x="32" y="184" fill="#fff" font-size="34" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>買取</text><g transform="translate(346,167)" data-astro-cid-yuatfsof><rect width="22" height="22" rx="6" fill="#f0c05a" data-astro-cid-yuatfsof></rect><text x="11" y="16" text-anchor="middle" fill="#3a1830" font-size="12" font-weight="800" data-astro-cid-yuatfsof>帳</text></g></svg></span></div><div class="article-card__body" data-astro-cid-7ahxywo7><span class="badge badge--hobby-kaitori">フィギュア・プラモの買取</span><h3 class="article-card__title" data-astro-cid-7ahxywo7>プラモデルの買取はどこに売る？未組立・組立済み別に、宅配で送れる3社の条件を公式情報で比べた</h3><p class="article-card__desc" data-astro-cid-7ahxywo7>積んだままのプラモデルを売るなら、未組立か組立済みかで送り先を選び、送料・断ったときの返送料・状態ごとの扱いを確かめるのが近道です。プラモデルを扱う宅配買取3社の条件を公式ページの記載どおりに並べ、売る前の準備と梱包のしかたをまとめました。</p><p class="article-card__meta" data-astro-cid-7ahxywo7><time datetime="2026-12-07T00:00:00.000Z" data-astro-cid-7ahxywo7>2026年12月7日</time><span aria-hidden="true" data-astro-cid-7ahxywo7> ・ </span>読了約8分</p></div></a><a class="card article-card" href="/articles/tokutei-shoutorihiki-juusho-hyouki/" data-astro-cid-7ahxywo7><div class="article-card__media" data-astro-cid-7ahxywo7><span class="eyecatch" data-astro-cid-yuatfsof><svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false" data-astro-cid-yuatfsof><defs data-astro-cid-yuatfsof><linearGradient id="ecudn0xq-g" x1="0" y1="0" x2="1" y2="0" data-astro-cid-yuatfsof><stop offset="0" stop-color="#4a1d14" data-astro-cid-yuatfsof></stop><stop offset="0.55" stop-color="#7c3326" data-astro-cid-yuatfsof></stop><stop offset="1" stop-color="#a85543" data-astro-cid-yuatfsof></stop></linearGradient><pattern id="ecudn0xq-p" width="28" height="28" patternUnits="userSpaceOnUse" data-astro-cid-yuatfsof><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity="0.14" stroke-width="1" data-astro-cid-yuatfsof></path></pattern></defs><rect width="400" height="225" fill="url(#ecudn0xq-g)" data-astro-cid-yuatfsof></rect><rect width="400" height="225" fill="url(#ecudn0xq-p)" data-astro-cid-yuatfsof></rect><circle cx="351" cy="88" r="142" fill="#fff" fill-opacity="0.08" data-astro-cid-yuatfsof></circle><text x="32" y="50" fill="#fff" fill-opacity="0.72" font-size="10" font-weight="700" letter-spacing="2.4" data-astro-cid-yuatfsof>BUSINESS SERVICES</text><text x="32" y="104" fill="#fff" font-size="30" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>特定商取引法</text><text x="32" y="144" fill="#fff" font-size="30" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>住所</text><text x="32" y="184" fill="#fff" font-size="30" font-weight="800" letter-spacing="0.5" data-astro-cid-yuatfsof>バーチャルオフィス</text><g transform="translate(346,167)" data-astro-cid-yuatfsof><rect width="22" height="22" rx="6" fill="#e9c46a" data-astro-cid-yuatfsof></rect><text x="11" y="16" text-anchor="middle" fill="#4a1d14" font-size="12" font-weight="800" data-astro-cid-yuatfsof>帳</text></g></svg></span></div><div class="article-card__body" data-astro-cid-7ahxywo7><span class="badge badge--services">開業・法人サービス</span><h3 class="article-card__title" data-astro-cid-7ahxywo7>ネットショップの特定商取引法、住所は自宅でなくてもいい？省略要件とバーチャルオフィスの注意点</h3><p class="article-card__desc" data-astro-cid-7ahxywo7>特定商取引法の通信販売表記では原則として住所の記載が必要ですが、一定の要件を満たせば省略でき、バーチャルオフィスの住所を使うことも可能です。ただし実態のない住所表示は認められないため、契約前に対応体制を確認する必要があります。開業届の有無や法人・個人の別による違いも解説します。</p><p class="article-card__meta" data-astro-cid-7ahxywo7><time datetime="2026-09-15T00:00:00.000Z" data-astro-cid-7ahxywo7>2026年9月15日</time><span aria-hidden="true" data-astro-cid-7ahxywo7> ・ </span>読了約5分</p></div></a></div></section><p class="article__guide-hub-link" data-astro-cid-sgg5joot><a class="arrow-link" href="/guides/hobby-kaitori/" data-astro-cid-sgg5joot>フィギュア・プラモの買取の記事をまとめて見る <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></a></p><section class="article__tools" aria-labelledby="tools-heading" data-astro-cid-sgg5joot><h2 id="tools-heading" data-astro-cid-sgg5joot>使えるツール</h2><div class="card-grid" data-astro-cid-sgg5joot><a class="card article__tool-card" href="/tools/parcel-size/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 L21 7.5 L21 16.5 L12 21 L3 16.5 L3 7.5 Z"></path><path d="M3 7.5 L12 12 L21 7.5"></path><path d="M12 12 L12 21"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>宅配便サイズ判定・送料目安</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>縦・横・高さ・重量を入れるだけで、宅配便のサイズ区分と3社の送料目安がすぐわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/packaging-cost/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="14" height="10" rx="1.5"></rect><path d="M3 14 L17 14"></path><path d="M19 3 L19 11 M19 11 L16 8 M19 11 L22 8"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>梱包コスト削減シミュレーター</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>出荷件数と資材単価を入れると、梱包コストの削減額を月額・年額で試算します。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/startup-kit/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 3.5 h6 a1 1 0 0 1 1 1 v1.5 h-8 v-1.5 a1 1 0 0 1 1 -1 Z"></path><path d="M8.5 12 L10 13.5 L13.5 10"></path><path d="M8.5 17 L15.5 17"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>開業備品チェックリスト・概算費用</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>形態と人数を選ぶと、開業に必要な備品と概算費用をチェックリストで確認できます。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/business-prime/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 L4 4"></path><path d="M4 20 L21 20"></path><path d="M7 20 L7 14"></path><path d="M11 20 L11 10"></path><path d="M15 20 L15 15"></path><path d="M19 20 L19 7"></path><path d="M5 16 L20 8"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>Business Prime 損益分岐計算</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>注文回数と送料を入れると、プライムビジネス（旧Businessプライム）の元が取れる回数がわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/amazon-business-check/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 9 l2 2 l3.5 -3.5"></path><path d="M8 15 h8"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>Amazonビジネスが必要か判定</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>5つの質問に答えるだけで、Amazonビジネスが「要る」「今は要らない」「どちらでも」のどれかがわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/virtual-office-cost/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21 L4 10 L12 4 L20 10 L20 21"></path><path d="M4 21 L20 21"></path><rect x="10" y="14" width="4" height="7"></rect><path d="M7 10.5 L7 13.5"></path><path d="M17 10.5 L17 13.5"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>バーチャルオフィス費用シミュレータ</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>使い方・郵便物の転送頻度・電話番号の要否を選ぶと、月額・年額の目安がわかります。各社の公式料金で初年度・年額の比較もできます。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/henkou-touki-hiyou/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 h8 l4 4 v14 h-12 Z"></path><path d="M14 3 v4 h4"></path><path d="M9 12 h6"></path><path d="M9 16 h6"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>変更登記の費用計算（登録免許税・書類作成）</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>本店移転・役員変更・商号変更などを選ぶと、登録免許税と書類作成の費用（自分で作る場合・GVA法人登記）の目安がわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a></div></section><p class="email-signup__pending" data-astro-cid-kdlozfn6>メール登録機能は準備中です。</p></article></main><footer class="site-footer" data-astro-cid-z4jru4n3><div class="site-footer__inner" data-astro-cid-z4jru4n3><div class="site-footer__top" data-astro-cid-z4jru4n3><div class="site-footer__about" data-astro-cid-z4jru4n3><p class="site-footer__brand" data-astro-cid-z4jru4n3><span class="brand-mark" aria-hidden="true" data-astro-cid-z4jru4n3>帳</span>そろえ帳</p><p class="site-footer__desc" data-astro-cid-z4jru4n3>鉄道模型（Nゲージ）の始め方と、使わなくなった模型・ホビーの売り方をまとめるガイド。</p></div><nav class="site-footer__nav site-footer__picks" aria-label="鉄道模型・ホビーの記事" data-astro-cid-z4jru4n3><p class="site-footer__heading" data-astro-cid-z4jru4n3>鉄道模型・ホビーの記事</p><ul data-astro-cid-z4jru4n3><li data-astro-cid-z4jru4n3><a href="/articles/figure-kaitori-osusume/" data-astro-cid-z4jru4n3>フィギュア買取のおすすめはどこ</a></li><li data-astro-cid-z4jru4n3><a href="/articles/tetsudo-mokei-kaitori-osusume/" data-astro-cid-z4jru4n3>鉄道模型の買取おすすめはどこ</a></li><li data-astro-cid-z4jru4n3><a href="/articles/figure-matomeuri/" data-astro-cid-z4jru4n3>フィギュアのまとめ売りガイド</a></li><li data-astro-cid-z4jru4n3><a href="/articles/ho-gauge-kaitori/" data-astro-cid-z4jru4n3>HOゲージ（16番）の買取はどこに頼む</a></li><li data-astro-cid-z4jru4n3><a href="/articles/n-gauge-kaitori-junbi/" data-astro-cid-z4jru4n3>Nゲージを買取に出す前の準備5つ</a></li><li data-astro-cid-z4jru4n3><a href="/articles/n-gauge-starter-set/" data-astro-cid-z4jru4n3>Nゲージのスターターセットの選び方</a></li><li data-astro-cid-z4jru4n3><a href="/articles/puramoderu-kaitori/" data-astro-cid-z4jru4n3>プラモデルの買取はどこに売る</a></li><li data-astro-cid-z4jru4n3><a href="/articles/purareru-kaitori/" data-astro-cid-z4jru4n3>プラレールの買取はどこ</a></li></ul></nav><nav class="site-footer__nav" aria-label="フッターナビゲーション" data-astro-cid-z4jru4n3><ul data-astro-cid-z4jru4n3><li data-astro-cid-z4jru4n3><a href="/articles/" data-astro-cid-z4jru4n3>記事一覧</a></li><li data-astro-cid-z4jru4n3><a href="/guides/" data-astro-cid-z4jru4n3>以前の記事（調達・手続き）</a></li><li data-astro-cid-z4jru4n3><a href="/tools/" data-astro-cid-z4jru4n3>以前の計算ツール</a></li><li data-astro-cid-z4jru4n3><a href="/about/" data-astro-cid-z4jru4n3>運営者</a></li><li data-astro-cid-z4jru4n3><a href="/disclosure/" data-astro-cid-z4jru4n3>広告・PR方針</a></li><li data-astro-cid-z4jru4n3><a href="/privacy/" data-astro-cid-z4jru4n3>プライバシーポリシー</a></li><li data-astro-cid-z4jru4n3><a href="/contact/" data-astro-cid-z4jru4n3>お問い合わせ</a></li></ul></nav></div><div class="site-footer__bottom" data-astro-cid-z4jru4n3><p class="site-footer__copyright" data-astro-cid-z4jru4n3>© 2026 そろえ帳</p></div></div></footer></body></html>

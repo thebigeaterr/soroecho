@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="ja" data-astro-cid-z4jru4n3><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理 | そろえ帳</title><script async src="https://www.googletagmanager.com/gtag/js?id=G-VSD94V6KQX"></script><script>(function(){const gaId = "G-VSD94V6KQX";
+
+            window.dataLayer = window.dataLayer || [];
+            // define:vars はこのスクリプトを関数で包むため、下のクリック計測から呼べるよう window に置く
+            window.gtag = function gtag() {
+              dataLayer.push(arguments);
+            };
+            gtag('js', new Date());
+            gtag('config', gaId, { anonymize_ip: true });
+          })();</script><script>
+      document.addEventListener('click', function (event) {
+        var anchor = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+        if (!anchor) return;
+        var href = anchor.href;
+        // 自作の note（有料テンプレ等）へのクリック（2026-10-03）。アフィリの KPI に混ざらないよう別イベントで送る
+        if (href.indexOf('note.com/like_quince7527') !== -1) {
+          if (typeof gtag === 'function') gtag('event', 'note_click', { link_url: href, page_path: location.pathname });
+          return;
+        }
+        var linkKind = null;
+        if (href.indexOf('amazon.co.jp/tryAB') !== -1) {
+          linkKind = 'amazon_business';
+        } else if (
+          (href.indexOf('amazon.co.jp') !== -1 || href.indexOf('amazon.com') !== -1) &&
+          href.indexOf('tag=') !== -1
+        ) {
+          linkKind = 'amazon';
+        } else if (href.indexOf('px.a8.net') !== -1) {
+          linkKind = 'a8';
+        } else if (href.indexOf('hb.afl.rakuten.co.jp') !== -1 || href.indexOf('af.moshimo.com') !== -1) {
+          linkKind = 'rakuten';
+        } else if ((anchor.getAttribute('rel') || '').indexOf('sponsored') !== -1) {
+          linkKind = 'other';
+        }
+        if (!linkKind) return;
+        var linkDomain = '';
+        try {
+          linkDomain = new URL(href, location.href).hostname;
+        } catch (e) {}
+        if (typeof gtag === 'function') {
+          gtag('event', 'affiliate_click', {
+            link_kind: linkKind,
+            link_domain: linkDomain,
+            offer_id: anchor.dataset.offer || '',
+            page_path: location.pathname,
+          });
+        }
+        // 自前の計測。bot（webdriver）は送らない。失敗してもリンクの動きには影響させない
+        try {
+          if (!navigator.webdriver && navigator.sendBeacon) {
+            navigator.sendBeacon(
+              'https://t.soroecho.com/c',
+              JSON.stringify({
+                kind: linkKind,
+                offer: anchor.dataset.offer || '',
+                page: location.pathname,
+                href_host: linkDomain,
+              }),
+            );
+          }
+        } catch (e) {}
+      });
+    </script><meta name="description" content="Nゲージを始めるなら、線路・車両・電源装置がそろった入門セットを1つ選ぶのが近道です。必要なもの、セットと単品の違い、置き場所の考え方、KATOとTOMIXの入門セットの価格を公式情報で整理し、買う順番まで初心者向けに解説します。"><link rel="canonical" href="https://soroecho.com/articles/n-gauge-hajimekata/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icons/192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/icons/180.png"><link rel="alternate" type="application/rss+xml" title="そろえ帳" href="/rss.xml"><meta name="robots" content="index, follow"><meta name="generator" content="Astro v7.3.1"><meta property="og:type" content="article"><meta property="og:site_name" content="そろえ帳"><meta property="og:title" content="Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理 | そろえ帳"><meta property="og:description" content="Nゲージを始めるなら、線路・車両・電源装置がそろった入門セットを1つ選ぶのが近道です。必要なもの、セットと単品の違い、置き場所の考え方、KATOとTOMIXの入門セットの価格を公式情報で整理し、買う順番まで初心者向けに解説します。"><meta property="og:url" content="https://soroecho.com/articles/n-gauge-hajimekata/"><meta property="og:locale" content="ja_JP"><meta property="og:image" content="https://soroecho.com/og/n-gauge-hajimekata.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理 — そろえ帳"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理 | そろえ帳"><meta name="twitter:description" content="Nゲージを始めるなら、線路・車両・電源装置がそろった入門セットを1つ選ぶのが近道です。必要なもの、セットと単品の違い、置き場所の考え方、KATOとTOMIXの入門セットの価格を公式情報で整理し、買う順番まで初心者向けに解説します。"><meta name="twitter:image" content="https://soroecho.com/og/n-gauge-hajimekata.png"><meta name="twitter:site" content="@soroecho"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"そろえ帳","url":"https://soroecho.com","description":"鉄道模型（Nゲージ）の始め方と、使わなくなった模型・ホビーの売り方をまとめるガイド。"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"そろえ帳","url":"https://soroecho.com"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://soroecho.com/"},{"@type":"ListItem","position":2,"name":"記事一覧","item":"https://soroecho.com/articles/"},{"@type":"ListItem","position":3,"name":"Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理","item":"https://soroecho.com/articles/n-gauge-hajimekata/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理","description":"Nゲージを始めるなら、線路・車両・電源装置がそろった入門セットを1つ選ぶのが近道です。必要なもの、セットと単品の違い、置き場所の考え方、KATOとTOMIXの入門セットの価格を公式情報で整理し、買う順番まで初心者向けに解説します。","url":"https://soroecho.com/articles/n-gauge-hajimekata/","datePublished":"2026-12-10T00:00:00.000Z","dateModified":"2026-12-10T00:00:00.000Z","author":{"@type":"Organization","name":"そろえ帳 運営者"},"publisher":{"@type":"Organization","name":"そろえ帳"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://soroecho.com/articles/n-gauge-hajimekata/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Nゲージの「N」は何の意味ですか？","acceptedAnswer":{"@type":"Answer","text":"英語の Nine（9）の頭文字で、線路の幅（軌間）が9mmであることに由来します。縮尺は多くが1/150で、新幹線や外国形の車両は1/160です。"}},{"@type":"Question","name":"Nゲージを始めるのに最低限必要なものは？","acceptedAnswer":{"@type":"Answer","text":"線路（レール）、車両、電源装置（パワーユニットやコントローラーと呼ばれる、速度を操作する機器）、電気を線路に送るつなぎの4つです。入門セットにはこれらがまとまっています。"}},{"@type":"Question","name":"KATOとTOMIXはどちらを選べばよいですか？","acceptedAnswer":{"@type":"Answer","text":"どちらも主なメーカーで、入門セットがあります。まず好きな車両が入っているセットを基準に選ぶと迷いにくいです。詳しい比較は記事内のリンク先にまとめています。"}},{"@type":"Question","name":"セットと単品はどちらで始めるのがよいですか？","acceptedAnswer":{"@type":"Answer","text":"初めてなら、必要なものがそろうセットが分かりやすいです。すでに線路や電源装置を持っている場合や、特定の車両だけ欲しい場合は単品が向いています。"}}]}</script><link rel="stylesheet" href="/_astro/BaseLayout.B0urTzgN.css"><style>.email-signup[data-astro-cid-kdlozfn6]{background:var(--color-bg-card);border:1px solid var(--color-border);border-radius:var(--radius-lg);margin:2.5rem 0;padding:1.5rem}.email-signup[data-astro-cid-kdlozfn6] h2[data-astro-cid-kdlozfn6]{border-left:none;margin:0 0 .5rem;padding-left:0;font-size:1.05rem}.email-signup__lead[data-astro-cid-kdlozfn6]{color:var(--color-text-muted);margin:0 0 1rem;font-size:.9rem;line-height:1.8}.email-signup__label[data-astro-cid-kdlozfn6]{display:none}.email-signup__row[data-astro-cid-kdlozfn6]{flex-wrap:wrap;gap:.75rem;display:flex}.email-signup__input[data-astro-cid-kdlozfn6]{border:1px solid var(--color-border-strong);border-radius:var(--radius-sm);background:var(--color-bg);flex:240px;padding:.6rem .8rem;font-size:.95rem}.email-signup__button[data-astro-cid-kdlozfn6]{background:var(--color-primary);color:#fff;border-radius:var(--radius-sm);cursor:pointer;border:none;height:44px;padding:0 1.5rem;font-size:.95rem;font-weight:700}.email-signup__button[data-astro-cid-kdlozfn6]:hover{background:var(--color-primary-hover)}.email-signup__pending[data-astro-cid-kdlozfn6]{color:var(--color-text-muted);margin:2rem 0;font-size:.8rem}
+.eyecatch[data-astro-cid-yuatfsof]{line-height:0;display:block}.eyecatch[data-astro-cid-yuatfsof] svg{width:100%;height:auto;display:block}.article-card[data-astro-cid-7ahxywo7]{gap:0;padding:0;overflow:hidden}.article-card__media[data-astro-cid-7ahxywo7]{border-bottom:1px solid var(--color-border)}.article-card__body[data-astro-cid-7ahxywo7]{flex-direction:column;flex:1;padding:1.25rem 1.5rem 1.5rem;display:flex}.article-card__title[data-astro-cid-7ahxywo7]{color:var(--color-text);-webkit-line-clamp:2;-webkit-box-orient:vertical;margin:.75rem 0 .25rem;font-size:1.05rem;font-weight:800;line-height:1.5;display:-webkit-box;overflow:hidden}.article-card__desc[data-astro-cid-7ahxywo7]{color:var(--color-text-muted);-webkit-line-clamp:2;-webkit-box-orient:vertical;flex:1;margin:0;font-size:.9rem;line-height:1.7;display:-webkit-box;overflow:hidden}.article-card__meta[data-astro-cid-7ahxywo7]{color:var(--color-text-muted);margin:.9rem 0 0;font-size:.78rem}
+</style><link rel="stylesheet" href="/_astro/_slug_.DE7v3Ud6.css"></head><body data-astro-cid-z4jru4n3><a class="skip-link" href="#main-content" data-astro-cid-z4jru4n3>本文へ移動</a><header class="site-header" data-astro-cid-z4jru4n3><div class="site-header__inner" data-astro-cid-z4jru4n3><p class="site-header__name" data-astro-cid-z4jru4n3><a href="/" data-astro-cid-z4jru4n3><span class="brand-mark" aria-hidden="true" data-astro-cid-z4jru4n3>帳</span>そろえ帳</a></p><nav class="site-nav" aria-label="主要ナビゲーション" data-astro-cid-z4jru4n3><ul data-astro-cid-z4jru4n3><li data-astro-cid-z4jru4n3><a href="/articles/" data-astro-cid-z4jru4n3>記事一覧</a></li><li data-astro-cid-z4jru4n3><a href="/about/" data-astro-cid-z4jru4n3>運営者</a></li></ul></nav></div></header><main id="main-content" data-astro-cid-z4jru4n3><p class="pr-notice" data-astro-cid-jqv5i22p>本ページにはアフィリエイト広告（Amazonアソシエイト等）が含まれます。表示内容は公式情報と自費体験に基づき、報酬の有無で評価を変えることはありません。</p><div class="breadcrumbs-wrap" data-astro-cid-z4jru4n3><nav class="breadcrumbs" aria-label="パンくずリスト" data-astro-cid-vx4iavld><ol data-astro-cid-vx4iavld><li data-astro-cid-vx4iavld><a href="/" data-astro-cid-vx4iavld>トップ</a><span class="breadcrumbs__sep" aria-hidden="true" data-astro-cid-vx4iavld>›</span></li><li data-astro-cid-vx4iavld><a href="/articles/" data-astro-cid-vx4iavld>記事一覧</a><span class="breadcrumbs__sep" aria-hidden="true" data-astro-cid-vx4iavld>›</span></li><li data-astro-cid-vx4iavld><span aria-current="page" data-astro-cid-vx4iavld>Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理</span></li></ol></nav></div><article class="page article" data-astro-cid-sgg5joot><div class="article__eyecatch" data-astro-cid-sgg5joot><span class="eyecatch" data-astro-cid-yuatfsof><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false">
+  <rect width="400" height="225" fill="#f7f2e8"/>
+  <circle cx="300" cy="116" r="92" fill="#2f5d9e" opacity="0.10"/>
+  <g transform="translate(222,54) scale(0.95)"><g>
+        <ellipse cx="88" cy="74" rx="86" ry="40" fill="none" stroke="#c9bfae" stroke-width="12"/>
+        <ellipse cx="88" cy="74" rx="86" ry="40" fill="none" stroke="#2a2f38" stroke-width="2.5" stroke-dasharray="3 7"/>
+        <ellipse cx="88" cy="74" rx="56" ry="20" fill="#eef3fa" opacity="0.7"/>
+        <g transform="translate(22,74) scale(0.82)"><g>
+    <path d="M70 4 l10 -8 l10 8 M74 -4 h12" stroke="#2a2f38" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <rect x="0" y="4" width="150" height="46" rx="11" fill="#2f5d9e"/>
+    <path d="M128 4 h11 a11 11 0 0 1 11 11 v16 h-22 z" fill="#eef3fa"/>
+    <rect x="0" y="34" width="150" height="6" fill="#e8a93a"/>
+    <rect x="20" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="42" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="64" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="86" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/>
+    <rect x="8" y="50" width="134" height="5" rx="2" fill="#2a2f38"/>
+    <rect x="14" y="54" width="38" height="8" rx="3" fill="#2a2f38"/>
+    <rect x="98" y="54" width="38" height="8" rx="3" fill="#2a2f38"/>
+    <circle cx="22" cy="63" r="6" fill="#2a2f38"/><circle cx="22" cy="63" r="2.2" fill="#c9bfae"/><circle cx="44" cy="63" r="6" fill="#2a2f38"/><circle cx="44" cy="63" r="2.2" fill="#c9bfae"/><circle cx="106" cy="63" r="6" fill="#2a2f38"/><circle cx="106" cy="63" r="2.2" fill="#c9bfae"/><circle cx="128" cy="63" r="6" fill="#2a2f38"/><circle cx="128" cy="63" r="2.2" fill="#c9bfae"/>
+  </g></g>
+      </g></g>
+  <rect x="22" y="26" width="64" height="22" rx="11" fill="#2f5d9e"/>
+  <text x="32" y="41" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#ffffff">鉄道模型</text>
+  <text x="22" y="126.05" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="23" font-weight="800" fill="#1f2630">Nゲージの始め方</text>
+  <rect x="22" y="190" width="28" height="3" rx="1.5" fill="#e8a93a"/>
+  <text x="56" y="195" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#7d7464">そろえ帳</text>
+</svg></span></div><span class="badge badge--railway-model">鉄道模型</span><h1 data-astro-cid-sgg5joot>Nゲージの始め方｜何から買う？必要なものと順番を初心者向けに整理</h1><p class="article__meta" data-astro-cid-sgg5joot>公開日: <time datetime="2026-12-10T00:00:00.000Z" data-astro-cid-sgg5joot>2026年12月10日</time><span class="article__meta-sep" aria-hidden="true" data-astro-cid-sgg5joot>・</span>読了目安: 約6分</p><nav class="article__toc" aria-label="目次" data-astro-cid-sgg5joot><p class="article__toc-title" data-astro-cid-sgg5joot>目次</p><ol data-astro-cid-sgg5joot><li data-astro-cid-sgg5joot><a href="#結論まずは全部入りの入門セットを1つ選ぶ" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>01</span>結論：まずは「全部入りの入門セット」を1つ選ぶ</a></li><li data-astro-cid-sgg5joot><a href="#nゲージとは大きさの基本" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>02</span>Nゲージとは：大きさの基本</a></li><li data-astro-cid-sgg5joot><a href="#走らせるために必要なもの" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>03</span>走らせるために必要なもの</a></li><li data-astro-cid-sgg5joot><a href="#そろえる順番" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>04</span>そろえる順番</a></li><li data-astro-cid-sgg5joot><a href="#セット1つで始める場合と単品で始める場合の違い" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>05</span>セット1つで始める場合と単品で始める場合の違い</a></li><li data-astro-cid-sgg5joot><a href="#入門セットの価格公式の目安" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>06</span>入門セットの価格：公式の目安</a></li><li data-astro-cid-sgg5joot><a href="#置き場所の考え方" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>07</span>置き場所の考え方</a></li><li data-astro-cid-sgg5joot><a href="#始めた後に足すもの" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>08</span>始めた後に足すもの</a></li><li data-astro-cid-sgg5joot><a href="#まとめ" data-astro-cid-sgg5joot><span class="article__toc-number" data-astro-cid-sgg5joot>09</span>まとめ</a></li></ol></nav><div class="article__body" data-astro-cid-sgg5joot><h2 id="結論まずは全部入りの入門セットを1つ選ぶ">結論：まずは「全部入りの入門セット」を1つ選ぶ</h2>
+<p>Nゲージを始めるなら、線路・車両・電源装置がひとつの箱にまとまった入門セットから入るのが、いちばん迷いにくい方法です。</p>
+<p>何を買えば走るのか分からないまま単品を集めると、必要なものが足りず走らせられないことがあります。セットなら、箱を開けて組み立てればすぐ走らせられます。</p>
+<p>主なメーカーは KATO（関水金属）と TOMIX（トミーテック）の2社です。どちらも入門セットを出しています。</p>
+<p>この記事では、必要なもの、そろえる順番、セットと単品の違い、置き場所、費用の目安を順に説明します。</p>
+<h2 id="nゲージとは大きさの基本">Nゲージとは：大きさの基本</h2>
+<p>Nゲージは、線路の幅（軌間）が9mmの鉄道模型です。Nは英語の Nine（9）から来ています。</p>
+<p>縮尺は1/150が基本で、新幹線や外国形の車両は1/160です。実物の150分の1ほどの大きさなので、机や棚の上にも線路を広げやすいのが特長です。</p>
+<p>線路を買い足すときは、最初に買ったセットと同じメーカーの線路から選ぶと迷いにくくなります。KATOの線路は「ユニトラック」、TOMIXの線路は「ファイントラック」という名前です。</p>
+<p>出典：<a href="https://www.tomytec.co.jp/tomix/nyumon/beginner.html">TOMIX Nゲージ入門</a>、<a href="https://faq.katomodels.com/N%E3%82%B2%E3%83%BC%E3%82%B8-66c7232fcbacff001d80245c">KATO FAQ</a>（2026-12-10 確認）</p>
+<h2 id="走らせるために必要なもの">走らせるために必要なもの</h2>
+<p>車両を走らせるには、次の4つが要ります。「nゲージ 必要なもの」で迷ったら、この4つがあるかを確認してください。</p>
+<table>
+<thead>
+<tr>
+<th>必要なもの</th>
+<th>役目</th>
+<th>補足</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>線路（レール）</td>
+<td>車両が走る道。電気の通り道でもある</td>
+<td>小判形（楕円形）に組めるセットが多い</td>
+</tr>
+<tr>
+<td>車両</td>
+<td>電車や機関車など</td>
+<td>自分で動く車両を動力車と呼ぶ</td>
+</tr>
+<tr>
+<td>電源装置</td>
+<td>速度や向きを操作する機器</td>
+<td>パワーユニット、コントローラー、パワーパックなどと呼ばれる</td>
+</tr>
+<tr>
+<td>電気を線路に送るつなぎ</td>
+<td>電源装置と線路をつなぐ部品</td>
+<td>TOMIX では D.C.フィーダーN</td>
+</tr>
+</tbody>
+</table>
+<p>車両のうち、モーターを内蔵して自走するものを動力車といいます。客車や貨車のように、引かれて走る車両とは区別されます。</p>
+<p>入門セットには、これらがひとまとまりで入っています。TOMIX には「ベーシックセット」、KATO には「スターターセット」という名前の全部入りがあります。</p>
+<h2 id="そろえる順番">そろえる順番</h2>
+<p>初めてなら、次の順番で進めると無駄が出にくくなります。</p>
+<ol>
+<li><strong>置き場所を決める。</strong> 机の上か、床か、棚の上かを先に決めます。</li>
+<li><strong>入門セットを1つ選ぶ。</strong> 好きな車両が入っているものを基準にします。</li>
+<li><strong>セットで走らせてみる。</strong> まず線路を小判形に組み、車両を乗せて走らせます。</li>
+<li><strong>足りないものを足す。</strong> 慣れたら、車両や線路を追加します。</li>
+<li><strong>見た目を整える。</strong> 建物や草木などの情景部品は、走らせることに慣れてからで十分です。</li>
+</ol>
+<p>ここで大事なのは、3番まで終わってから追加を考えることです。走らせて初めて、「もっと長い編成にしたい」「線路を広げたい」といった好みが見えてきます。</p>
+<p>子どもと始める場合は、まず箱から出して一緒に組み立てるところから楽しめます。細かい部品があるので、小さなお子さんには大人が付き添ってください。</p>
+<h2 id="セット1つで始める場合と単品で始める場合の違い">セット1つで始める場合と単品で始める場合の違い</h2>
+<p>迷ったときは、次の表で自分の状況に近い方を選んでください。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>セットで始める</th>
+<th>単品で始める</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>必要なものがそろうか</td>
+<td>ひとまとめで入っている</td>
+<td>自分で選んで集める</td>
+</tr>
+<tr>
+<td>向いている人</td>
+<td>完全な初心者、子どもと始める親</td>
+<td>すでに線路や電源装置がある人</td>
+</tr>
+<tr>
+<td>失敗しにくさ</td>
+<td>部品の不足が起きにくい</td>
+<td>買い忘れに注意</td>
+</tr>
+<tr>
+<td>自由度</td>
+<td>内容は決まっている</td>
+<td>車両や線路を自由に選べる</td>
+</tr>
+</tbody>
+</table>
+<p><strong>あなたの場合の分岐</strong></p>
+<ul>
+<li><strong>何も持っていない：</strong> セットから始めるのが安心です。</li>
+<li><strong>好きな車両がはっきりしている：</strong> その車両が入るセットを探します。なければ、セットに加えて単品で車両を買う方法もあります。</li>
+<li><strong>以前にNゲージを持っていた、または家族から譲り受けた：</strong> 線路や電源装置が使えるか確認してから、足りないものだけを単品で足します。</li>
+<li><strong>近くに模型店がある：</strong> 店頭で現物を見て、店員に相談できます。</li>
+<li><strong>近くに店がない：</strong> 通販で購入できます。セットの内容を公式ページで確認してから選びます。</li>
+</ul>
+<h2 id="入門セットの価格公式の目安">入門セットの価格：公式の目安</h2>
+<p>公式ページで確認できる価格は次のとおりです（2026-12-10 確認、税込）。</p>
+<table>
+<thead>
+<tr>
+<th>メーカー</th>
+<th>セット</th>
+<th>価格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KATO</td>
+<td>スターターセット</td>
+<td>希望小売価格 23,100〜28,050円</td>
+</tr>
+<tr>
+<td>TOMIX</td>
+<td>ベーシックセットSD E235系山手線（90189）</td>
+<td>25,300円</td>
+</tr>
+</tbody>
+</table>
+<p>KATOのスターターセットは、車両・小判形の線路一周分・パワーパックが1箱に入っています。パワーパックは、電源と速度を操作する部分が一体になった機器のことです。収録車両や内容はセットごとに違うため、買う前に公式ページで確認してください。</p>
+<p>出典：<a href="https://unitrack.katomodels.com/products/line_set/starter_set">KATO スターターセット</a>、<a href="https://www.tomytec.co.jp/tomix/products/n/90189.html">TOMIX 90189</a></p>
+<p>購入先の一例として、通販ではこのような検索から探せます。</p>
+<ul>
+<li><a href="https://www.amazon.co.jp/s?k=KATO%20%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88&tag=soroecho-22" rel="sponsored nofollow noopener" target="_blank">KATO スターターセット</a></li>
+<li><a href="https://www.amazon.co.jp/s?k=TOMIX%20%E3%83%99%E3%83%BC%E3%82%B7%E3%83%83%E3%82%AF%E3%82%BB%E3%83%83%E3%83%88%20SD%20E235%E7%B3%BB%E5%B1%B1%E6%89%8B%E7%B7%9A%2090189&tag=soroecho-22" rel="sponsored nofollow noopener" target="_blank">TOMIX ベーシックセット SD E235系山手線 90189</a></li>
+</ul>
+<p>KATOとTOMIXのどちらにするか迷ったら、<a href="/articles/kato-tomix-chigai/">KATOとTOMIXの違い</a>で選び方を、<a href="/articles/n-gauge-starter-set/">Nゲージのスターターセットの選び方</a>でセットの中身を比べられます。</p>
+<h2 id="置き場所の考え方">置き場所の考え方</h2>
+<p>置き場所は、買う前に決めておくと失敗しません。小判形の線路は、一周でそれなりの広さを使います。</p>
+<p>具体的な寸法はセットごとに異なるので、公式ページの製品情報で線路の大きさを確認し、置く場所に合わせてください。この記事では数字を挙げません。</p>
+<p>置き場所は主に3つの考え方があります。</p>
+<ol>
+<li><strong>机や座卓の上：</strong> 出し入れが手軽で、使うたびに組み立てられます。</li>
+<li><strong>床の上：</strong> 広く使えますが、踏んだり、ペットや小さな子どもが触れたりする心配があります。</li>
+<li><strong>専用の台や棚：</strong> 常設でき、すぐ走らせられます。ただしスペースが要ります。</li>
+</ol>
+<p><strong>あなたの場合の分岐</strong></p>
+<ul>
+<li><strong>常設できる場所がある：</strong> 線路を固定して、車両を楽しむ時間を増やせます。</li>
+<li><strong>片づけが必要：</strong> 走らせたあとに線路を外して箱へしまう前提で、収納場所も決めておきます。</li>
+<li><strong>子どもと遊ぶ：</strong> 床に広げる場合は、誤飲しやすい小さな部品の管理に気をつけます。</li>
+</ul>
+<p>線路を広げる前に、置く場所の寸法を測って、セットの線路一周分が収まるかを確認しておくと安心です。</p>
+<h2 id="始めた後に足すもの">始めた後に足すもの</h2>
+<p>走らせることに慣れたら、次のものを少しずつ足していきます。</p>
+<ul>
+<li><strong>車両の追加：</strong> 好きな電車や機関車を増やします。</li>
+<li><strong>線路の追加：</strong> 直線や曲線の線路を足して、レイアウト（線路の配置）を広げます。</li>
+<li><strong>情景部品：</strong> 駅や建物、木などを置いて、風景を作ります。</li>
+<li><strong>お手入れ用品：</strong> 線路や車輪が汚れると走りが悪くなるため、清掃の用品があると便利です。</li>
+</ul>
+<p>どれも、最初にそろえなくて構いません。順番を守って、無理のない範囲で広げましょう。</p>
+<h2 id="まとめ">まとめ</h2>
+<p>Nゲージは、入門セットを1つ選べば、必要なものがまとめてそろいます。まず置き場所を決め、セットで走らせ、足りないものを少しずつ足す順番がおすすめです。</p>
+<p>予算は、公式の価格を見ると、入門セットで2万円台（税込23,100〜28,050円）が目安です。詳しい比較は<a href="/articles/n-gauge-starter-set/">Nゲージのスターターセットの選び方</a>で確認できます。</p>
+<p>「鉄道模型 始めたい」と思ったときが、始めどきです。まずは好きな車両が入ったセットを探すところから始めてみてください。</p>
+<p>関連する購入先の例：</p>
+<ul>
+<li><a href="https://www.amazon.co.jp/s?k=KATO%20%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88%EF%BC%88%E8%BB%8A%E4%B8%A1%E5%85%A5%E3%82%8A%EF%BC%89&tag=soroecho-22" rel="sponsored nofollow noopener" target="_blank">KATO スターターセット（車両入り）</a></li>
+</ul>
+<p>（価格・内容は2026-12-10に公式ページで確認した情報です。購入前に最新の公式情報をご確認ください。）</p>
+</div><section class="article__faq" aria-labelledby="faq-heading" data-astro-cid-sgg5joot><h2 id="faq-heading" data-astro-cid-sgg5joot>よくある質問</h2><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>Nゲージの「N」は何の意味ですか？</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>英語の Nine（9）の頭文字で、線路の幅（軌間）が9mmであることに由来します。縮尺は多くが1/150で、新幹線や外国形の車両は1/160です。</p></div><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>Nゲージを始めるのに最低限必要なものは？</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>線路（レール）、車両、電源装置（パワーユニットやコントローラーと呼ばれる、速度を操作する機器）、電気を線路に送るつなぎの4つです。入門セットにはこれらがまとまっています。</p></div><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>KATOとTOMIXはどちらを選べばよいですか？</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>どちらも主なメーカーで、入門セットがあります。まず好きな車両が入っているセットを基準に選ぶと迷いにくいです。詳しい比較は記事内のリンク先にまとめています。</p></div><div class="article__faq-item" data-astro-cid-sgg5joot><p class="article__faq-q" data-astro-cid-sgg5joot><span class="article__faq-mark" aria-hidden="true" data-astro-cid-sgg5joot>Q</span>セットと単品はどちらで始めるのがよいですか？</p><p class="article__faq-a" data-astro-cid-sgg5joot><span class="article__faq-mark article__faq-mark--a" aria-hidden="true" data-astro-cid-sgg5joot>A</span>初めてなら、必要なものがそろうセットが分かりやすいです。すでに線路や電源装置を持っている場合や、特定の車両だけ欲しい場合は単品が向いています。</p></div></section><section class="article__sources" aria-labelledby="sources-heading" data-astro-cid-sgg5joot><h2 id="sources-heading" data-astro-cid-sgg5joot>出典</h2><ul data-astro-cid-sgg5joot><li data-astro-cid-sgg5joot><a href="https://www.tomytec.co.jp/tomix/nyumon/beginner.html" rel="noopener" target="_blank" data-astro-cid-sgg5joot>TOMIX Nゲージ入門（トミーテック）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-10）</span></li><li data-astro-cid-sgg5joot><a href="https://faq.katomodels.com/N%E3%82%B2%E3%83%BC%E3%82%B8-66c7232fcbacff001d80245c" rel="noopener" target="_blank" data-astro-cid-sgg5joot>Nゲージとは（KATO FAQ）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-10）</span></li><li data-astro-cid-sgg5joot><a href="http://start.katomodels.com/start/guide/category/4/blogid/1" rel="noopener" target="_blank" data-astro-cid-sgg5joot>KATO スターターセット ガイド</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-10）</span></li><li data-astro-cid-sgg5joot><a href="https://unitrack.katomodels.com/products/line_set/starter_set" rel="noopener" target="_blank" data-astro-cid-sgg5joot>KATO スターターセット 製品一覧（ユニトラック）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-10）</span></li><li data-astro-cid-sgg5joot><a href="https://www.tomytec.co.jp/tomix/products/n/90189.html" rel="noopener" target="_blank" data-astro-cid-sgg5joot>TOMIX ベーシックセットSD E235系山手線（90189）</a><span class="article__sources-date" data-astro-cid-sgg5joot>（確認日: 2026-12-10）</span></li></ul></section><section class="article__related" aria-labelledby="related-heading" data-astro-cid-sgg5joot><h2 id="related-heading" data-astro-cid-sgg5joot>関連記事</h2><div class="card-grid" data-astro-cid-sgg5joot><a class="card article-card" href="/articles/tetsudo-mokei-kaitori-osusume/" data-astro-cid-7ahxywo7><div class="article-card__media" data-astro-cid-7ahxywo7><span class="eyecatch" data-astro-cid-yuatfsof><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false">
+  <rect width="400" height="225" fill="#f7f2e8"/>
+  <circle cx="300" cy="116" r="92" fill="#2f5d9e" opacity="0.10"/>
+  <g transform="translate(222,54) scale(0.95)"><g transform="translate(0,30)"><g>
+    <path d="M76 4 l10 -8 l10 8 M80 -4 h12" stroke="#2a2f38" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <rect x="6" y="4" width="164" height="46" rx="11" fill="#2f5d9e"/>
+    <path d="M148 4 h11 a11 11 0 0 1 11 11 v16 h-22 z" fill="#eef3fa"/>
+    <rect x="6" y="34" width="164" height="6" fill="#e8a93a"/>
+    <rect x="26" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="48" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="70" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="92" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="114" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/>
+    <rect x="14" y="50" width="148" height="5" rx="2" fill="#2a2f38"/>
+    <rect x="20" y="54" width="38" height="8" rx="3" fill="#2a2f38"/>
+    <rect x="118" y="54" width="38" height="8" rx="3" fill="#2a2f38"/>
+    <circle cx="28" cy="63" r="6" fill="#2a2f38"/><circle cx="28" cy="63" r="2.2" fill="#c9bfae"/><circle cx="50" cy="63" r="6" fill="#2a2f38"/><circle cx="50" cy="63" r="2.2" fill="#c9bfae"/><circle cx="126" cy="63" r="6" fill="#2a2f38"/><circle cx="126" cy="63" r="2.2" fill="#c9bfae"/><circle cx="148" cy="63" r="6" fill="#2a2f38"/><circle cx="148" cy="63" r="2.2" fill="#c9bfae"/>
+  </g><rect x="0" y="70" width="186" height="4" rx="2" fill="#2a2f38"/><rect x="4" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="17" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="30" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="43" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="56" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="69" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="82" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="95" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="108" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="121" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="134" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="147" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="160" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="173" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/></g></g>
+  <rect x="22" y="26" width="64" height="22" rx="11" fill="#2f5d9e"/>
+  <text x="32" y="41" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#ffffff">鉄道模型</text>
+  <text x="22" y="92.75" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="25" font-weight="800" fill="#1f2630">鉄道模型の</text><text x="22" y="126.75" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="25" font-weight="800" fill="#1f2630">買取おすすめは</text><text x="22" y="160.75" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="25" font-weight="800" fill="#1f2630">どこ？</text>
+  <rect x="22" y="190" width="28" height="3" rx="1.5" fill="#e8a93a"/>
+  <text x="56" y="195" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#7d7464">そろえ帳</text>
+</svg></span></div><div class="article-card__body" data-astro-cid-7ahxywo7><span class="badge badge--railway-model">鉄道模型</span><h3 class="article-card__title" data-astro-cid-7ahxywo7>鉄道模型の買取おすすめはどこ？専門店6社の送料・返送料・買取方法を公式情報で比べた</h3><p class="article-card__desc" data-astro-cid-7ahxywo7>鉄道模型（Nゲージ・HO）の買取店を選ぶときは、送料・断ったときの返送料・宅配か出張かの3点で比べると失敗しにくくなります。専門店6社の条件を公式ページの記載どおりに表で並べ、数や住んでいる地域ごとに合う店をまとめました。</p><p class="article-card__meta" data-astro-cid-7ahxywo7><time datetime="2026-12-07T00:00:00.000Z" data-astro-cid-7ahxywo7>2026年12月7日</time><span aria-hidden="true" data-astro-cid-7ahxywo7> ・ </span>読了約5分</p></div></a><a class="card article-card" href="/articles/ho-gauge-kaitori/" data-astro-cid-7ahxywo7><div class="article-card__media" data-astro-cid-7ahxywo7><span class="eyecatch" data-astro-cid-yuatfsof><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false">
+  <rect width="400" height="225" fill="#f7f2e8"/>
+  <circle cx="300" cy="116" r="92" fill="#2f5d9e" opacity="0.10"/>
+  <g transform="translate(222,54) scale(0.95)"><g transform="translate(0,30)"><g>
+    <path d="M76 4 l10 -8 l10 8 M80 -4 h12" stroke="#2a2f38" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <rect x="6" y="4" width="164" height="46" rx="11" fill="#2f5d9e"/>
+    <path d="M148 4 h11 a11 11 0 0 1 11 11 v16 h-22 z" fill="#eef3fa"/>
+    <rect x="6" y="34" width="164" height="6" fill="#e8a93a"/>
+    <rect x="26" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="48" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="70" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="92" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/><rect x="114" y="16" width="15" height="14" rx="2.5" fill="#eef3fa"/>
+    <rect x="14" y="50" width="148" height="5" rx="2" fill="#2a2f38"/>
+    <rect x="20" y="54" width="38" height="8" rx="3" fill="#2a2f38"/>
+    <rect x="118" y="54" width="38" height="8" rx="3" fill="#2a2f38"/>
+    <circle cx="28" cy="63" r="6" fill="#2a2f38"/><circle cx="28" cy="63" r="2.2" fill="#c9bfae"/><circle cx="50" cy="63" r="6" fill="#2a2f38"/><circle cx="50" cy="63" r="2.2" fill="#c9bfae"/><circle cx="126" cy="63" r="6" fill="#2a2f38"/><circle cx="126" cy="63" r="2.2" fill="#c9bfae"/><circle cx="148" cy="63" r="6" fill="#2a2f38"/><circle cx="148" cy="63" r="2.2" fill="#c9bfae"/>
+  </g><rect x="0" y="70" width="186" height="4" rx="2" fill="#2a2f38"/><rect x="4" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="17" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="30" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="43" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="56" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="69" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="82" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="95" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="108" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="121" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="134" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="147" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="160" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/><rect x="173" y="75" width="8" height="5" rx="1.5" fill="#c9bfae"/></g></g>
+  <rect x="22" y="26" width="64" height="22" rx="11" fill="#2f5d9e"/>
+  <text x="32" y="41" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#ffffff">鉄道模型</text>
+  <text x="22" y="92.1" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="800" fill="#1f2630">HOゲージの</text><text x="22" y="127.1" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="800" fill="#1f2630">買取はどこに</text><text x="22" y="162.1" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="800" fill="#1f2630">頼む？</text>
+  <rect x="22" y="190" width="28" height="3" rx="1.5" fill="#e8a93a"/>
+  <text x="56" y="195" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#7d7464">そろえ帳</text>
+</svg></span></div><div class="article-card__body" data-astro-cid-7ahxywo7><span class="badge badge--railway-model">鉄道模型</span><h3 class="article-card__title" data-astro-cid-7ahxywo7>HOゲージ（16番）の買取はどこに頼む？真鍮製・キット・大きな車両を売る前の確認と梱包</h3><p class="article-card__desc" data-astro-cid-7ahxywo7>HOゲージ（16番）の鉄道模型を売るなら、まずHOを買取対象として公式に書いている店を選び、送料・返送料・出張の条件で絞り込むと迷いません。真鍮製やキット、組み立て品の扱い、大きく重い車両の梱包のしかたを、買取店とメーカーの公式ページの記載をもとにまとめました。</p><p class="article-card__meta" data-astro-cid-7ahxywo7><time datetime="2026-12-07T00:00:00.000Z" data-astro-cid-7ahxywo7>2026年12月7日</time><span aria-hidden="true" data-astro-cid-7ahxywo7> ・ </span>読了約8分</p></div></a><a class="card article-card" href="/articles/tokutei-shoutorihiki-juusho-hyouki/" data-astro-cid-7ahxywo7><div class="article-card__media" data-astro-cid-7ahxywo7><span class="eyecatch" data-astro-cid-yuatfsof><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false">
+  <rect width="400" height="225" fill="#f7f2e8"/>
+  <circle cx="300" cy="116" r="92" fill="#8a3b2c" opacity="0.10"/>
+  <g transform="translate(222,54) scale(0.95)"><g transform="translate(30,10)"><rect width="110" height="120" rx="8" fill="#8a3b2c"/><rect x="14" y="18" width="82" height="10" rx="3" fill="#eef3fa"/><rect x="14" y="40" width="60" height="8" rx="3" fill="#eef3fa"/><rect x="14" y="58" width="70" height="8" rx="3" fill="#eef3fa"/></g></g>
+  <rect x="22" y="26" width="97" height="22" rx="11" fill="#8a3b2c"/>
+  <text x="32" y="41" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#ffffff">開業のサービス</text>
+  <text x="22" y="94.7" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="800" fill="#1f2630">ネットショップの</text><text x="22" y="125.7" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="800" fill="#1f2630">特定商取引法、住</text><text x="22" y="156.7" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="800" fill="#1f2630">所は自宅でなく…</text>
+  <rect x="22" y="190" width="28" height="3" rx="1.5" fill="#e9c46a"/>
+  <text x="56" y="195" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif" font-size="11" font-weight="700" fill="#7d7464">そろえ帳</text>
+</svg></span></div><div class="article-card__body" data-astro-cid-7ahxywo7><span class="badge badge--services">開業・法人サービス</span><h3 class="article-card__title" data-astro-cid-7ahxywo7>ネットショップの特定商取引法、住所は自宅でなくてもいい？省略要件とバーチャルオフィスの注意点</h3><p class="article-card__desc" data-astro-cid-7ahxywo7>特定商取引法の通信販売表記では原則として住所の記載が必要ですが、一定の要件を満たせば省略でき、バーチャルオフィスの住所を使うことも可能です。ただし実態のない住所表示は認められないため、契約前に対応体制を確認する必要があります。開業届の有無や法人・個人の別による違いも解説します。</p><p class="article-card__meta" data-astro-cid-7ahxywo7><time datetime="2026-09-15T00:00:00.000Z" data-astro-cid-7ahxywo7>2026年9月15日</time><span aria-hidden="true" data-astro-cid-7ahxywo7> ・ </span>読了約5分</p></div></a></div></section><p class="article__guide-hub-link" data-astro-cid-sgg5joot><a class="arrow-link" href="/guides/railway-model/" data-astro-cid-sgg5joot>鉄道模型の記事をまとめて見る <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></a></p><section class="article__tools" aria-labelledby="tools-heading" data-astro-cid-sgg5joot><h2 id="tools-heading" data-astro-cid-sgg5joot>使えるツール</h2><div class="card-grid" data-astro-cid-sgg5joot><a class="card article__tool-card" href="/tools/parcel-size/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 L21 7.5 L21 16.5 L12 21 L3 16.5 L3 7.5 Z"></path><path d="M3 7.5 L12 12 L21 7.5"></path><path d="M12 12 L12 21"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>宅配便サイズ判定・送料目安</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>縦・横・高さ・重量を入れるだけで、宅配便のサイズ区分と3社の送料目安がすぐわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/packaging-cost/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="14" height="10" rx="1.5"></rect><path d="M3 14 L17 14"></path><path d="M19 3 L19 11 M19 11 L16 8 M19 11 L22 8"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>梱包コスト削減シミュレーター</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>出荷件数と資材単価を入れると、梱包コストの削減額を月額・年額で試算します。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/startup-kit/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 3.5 h6 a1 1 0 0 1 1 1 v1.5 h-8 v-1.5 a1 1 0 0 1 1 -1 Z"></path><path d="M8.5 12 L10 13.5 L13.5 10"></path><path d="M8.5 17 L15.5 17"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>開業備品チェックリスト・概算費用</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>形態と人数を選ぶと、開業に必要な備品と概算費用をチェックリストで確認できます。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/business-prime/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 L4 4"></path><path d="M4 20 L21 20"></path><path d="M7 20 L7 14"></path><path d="M11 20 L11 10"></path><path d="M15 20 L15 15"></path><path d="M19 20 L19 7"></path><path d="M5 16 L20 8"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>Business Prime 損益分岐計算</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>注文回数と送料を入れると、プライムビジネス（旧Businessプライム）の元が取れる回数がわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/amazon-business-check/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 9 l2 2 l3.5 -3.5"></path><path d="M8 15 h8"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>Amazonビジネスが必要か判定</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>5つの質問に答えるだけで、Amazonビジネスが「要る」「今は要らない」「どちらでも」のどれかがわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/virtual-office-cost/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21 L4 10 L12 4 L20 10 L20 21"></path><path d="M4 21 L20 21"></path><rect x="10" y="14" width="4" height="7"></rect><path d="M7 10.5 L7 13.5"></path><path d="M17 10.5 L17 13.5"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>バーチャルオフィス費用シミュレータ</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>使い方・郵便物の転送頻度・電話番号の要否を選ぶと、月額・年額の目安がわかります。各社の公式料金で初年度・年額の比較もできます。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a><a class="card article__tool-card" href="/tools/henkou-touki-hiyou/" data-astro-cid-sgg5joot><svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 h8 l4 4 v14 h-12 Z"></path><path d="M14 3 v4 h4"></path><path d="M9 12 h6"></path><path d="M9 16 h6"></path></svg><p class="article__tool-card-name" data-astro-cid-sgg5joot>変更登記の費用計算（登録免許税・書類作成）</p><p class="article__tool-card-desc" data-astro-cid-sgg5joot>本店移転・役員変更・商号変更などを選ぶと、登録免許税と書類作成の費用（自分で作る場合・GVA法人登記）の目安がわかります。</p><span class="arrow-link article__tool-card-cta" data-astro-cid-sgg5joot>使ってみる <span class="arrow-link__arrow" aria-hidden="true" data-astro-cid-sgg5joot>→</span></span></a></div></section><p class="email-signup__pending" data-astro-cid-kdlozfn6>メール登録機能は準備中です。</p></article></main><footer class="site-footer" data-astro-cid-z4jru4n3><div class="site-footer__inner" data-astro-cid-z4jru4n3><div class="site-footer__top" data-astro-cid-z4jru4n3><div class="site-footer__about" data-astro-cid-z4jru4n3><p class="site-footer__brand" data-astro-cid-z4jru4n3><span class="brand-mark" aria-hidden="true" data-astro-cid-z4jru4n3>帳</span>そろえ帳</p><p class="site-footer__desc" data-astro-cid-z4jru4n3>鉄道模型（Nゲージ）の始め方と、使わなくなった模型・ホビーの売り方をまとめるガイド。</p></div><nav class="site-footer__nav site-footer__picks" aria-label="鉄道模型・ホビーの記事" data-astro-cid-z4jru4n3><p class="site-footer__heading" data-astro-cid-z4jru4n3>鉄道模型・ホビーの記事</p><ul data-astro-cid-z4jru4n3><li data-astro-cid-z4jru4n3><a href="/articles/figure-kaitori-osusume/" data-astro-cid-z4jru4n3>フィギュア買取のおすすめはどこ</a></li><li data-astro-cid-z4jru4n3><a href="/articles/tetsudo-mokei-kaitori-osusume/" data-astro-cid-z4jru4n3>鉄道模型の買取おすすめはどこ</a></li><li data-astro-cid-z4jru4n3><a href="/articles/kato-tomix-chigai/" data-astro-cid-z4jru4n3>KATOとTOMIXの違いは</a></li><li data-astro-cid-z4jru4n3><a href="/articles/n-gauge-hajimekata/" data-astro-cid-z4jru4n3>Nゲージの始め方</a></li><li data-astro-cid-z4jru4n3><a href="/articles/figure-matomeuri/" data-astro-cid-z4jru4n3>フィギュアのまとめ売りガイド</a></li><li data-astro-cid-z4jru4n3><a href="/articles/ho-gauge-kaitori/" data-astro-cid-z4jru4n3>HOゲージ（16番）の買取はどこに頼む</a></li><li data-astro-cid-z4jru4n3><a href="/articles/n-gauge-kaitori-junbi/" data-astro-cid-z4jru4n3>Nゲージを買取に出す前の準備5つ</a></li><li data-astro-cid-z4jru4n3><a href="/articles/n-gauge-starter-set/" data-astro-cid-z4jru4n3>Nゲージのスターターセットの選び方</a></li></ul></nav><nav class="site-footer__nav" aria-label="フッターナビゲーション" data-astro-cid-z4jru4n3><ul data-astro-cid-z4jru4n3><li data-astro-cid-z4jru4n3><a href="/articles/" data-astro-cid-z4jru4n3>記事一覧</a></li><li data-astro-cid-z4jru4n3><a href="/guides/" data-astro-cid-z4jru4n3>以前の記事（調達・手続き）</a></li><li data-astro-cid-z4jru4n3><a href="/tools/" data-astro-cid-z4jru4n3>以前の計算ツール</a></li><li data-astro-cid-z4jru4n3><a href="/about/" data-astro-cid-z4jru4n3>運営者</a></li><li data-astro-cid-z4jru4n3><a href="/disclosure/" data-astro-cid-z4jru4n3>広告・PR方針</a></li><li data-astro-cid-z4jru4n3><a href="/privacy/" data-astro-cid-z4jru4n3>プライバシーポリシー</a></li><li data-astro-cid-z4jru4n3><a href="/contact/" data-astro-cid-z4jru4n3>お問い合わせ</a></li></ul></nav></div><div class="site-footer__bottom" data-astro-cid-z4jru4n3><p class="site-footer__copyright" data-astro-cid-z4jru4n3>© 2026 そろえ帳</p></div></div></footer></body></html>
